@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "test",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["test"]
+    },
+    {
+      "name": "build",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["build"]
+    }
+  ]
+}
